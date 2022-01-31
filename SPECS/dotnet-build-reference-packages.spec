@@ -1,11 +1,11 @@
 %global debug_package %{nil}
 
-%global commit cd5a8c6f5c67cbaa87755aafa8765e812ceaa2dc
+%global commit 045b2888ccfaf4c203c945a09b3f41f0e6393d1c
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 Name:           dotnet-build-reference-packages
 Version:        0
-Release:        10.20200608git%{shortcommit}%{?dist}
+Release:        11.20211215git%{shortcommit}%{?dist}
 Summary:        Reference packages needed by the .NET Core SDK build
 
 License:        MIT
@@ -68,6 +68,10 @@ cp -a Private.SourceBuild.ReferencePackages.%{version}.tar.gz %{buildroot}/%{_li
 
 
 %changelog
+* Wed Dec 15 2021 Omair Majid <omajid@redhat.com> - 0-11.20211215git045b288
+- Update to upstream commit 045b288
+- Related: RHBZ#2031429
+
 * Wed Jun 09 2021 Omair Majid <omajid@redhat.com> - 0-10.20200608gitcd5a8c6
 - Add Conflicts for dotnet5.0-build-reference-packages
 - Resolves: RHBZ#1949264
